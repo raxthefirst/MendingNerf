@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.nerf.mending.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AnvilMenuMixin",
+    "LootTableMixin",
+    "ChestBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
